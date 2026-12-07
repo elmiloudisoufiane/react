@@ -1,11 +1,15 @@
 import React from "react";
+import "../App.css";
 
-const card = ({ User }) => {
-    const { name, age } = User;
+const card = ({ name, age, isSpecial = false }) => {
+
     return (
         <>
-            <h1>Card Component Name : {name}</h1>
-            <h1>Card Component Age : {age}</h1>
+            <div className="user-card">
+                <p>username : {name}</p>
+                <p>age : {age}</p>
+                <p>{isSpecial ? "⭐" : null}</p>
+            </div>
         </>
     );
 };
