@@ -1,7 +1,7 @@
 import React from "react";
 import "../App.css";
 
-const card = ({ name, age, isSpecial = false }) => {
+const card = ({ name, age, isSpecial }) => {
 
     return (
         <>

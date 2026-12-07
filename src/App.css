@@ -13,4 +13,11 @@ body {
     background-color: #00ff26;
     border-radius: 10px;
     display: inline-block;
+    height: 150px;
+}
+
+.user-card:hover{
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #00a519;
 }
