@@ -13,13 +13,7 @@ function App() {
     <>
       <Header />
       <Userstats users={users}/>
-      {nameuser.length > 0 ? (
-        <div>
-          {nameuser.map((user) => <Card key={user.id} {...user} />)}
-        </div>
-      ) : (
-        <div>no users</div>
-      )}
+      {users.map((user)=> <Card key={user.id} {...user}/>)}
       <Footer />
     </>
   );
