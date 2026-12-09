@@ -1,16 +1,17 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f0f0;
+    background-color: #222;
     margin: 0;
     padding: 0;
     text-align: center;
+    color: #fff;
 }
 .user-card{
     padding: 10px;
     margin: 10px;
     width: 300px;
     text-align: center;
-    background-color: #00ff26;
+    background-color: #7300ff;
     border-radius: 10px;
     display: inline-block;
     height: 150px;
@@ -19,5 +20,5 @@ body {
 .user-card:hover{
     cursor: pointer;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    background-color: #00a519;
+    background-color: #5200b7;
 }

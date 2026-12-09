@@ -8,7 +8,7 @@ const card = ({ name, age, isSpecial }) => {
             <div className="user-card">
                 <p>username : {name}</p>
                 <p>age : {age}</p>
-                <p>{isSpecial ? "⭐" : null}</p>
+                <p>{isSpecial ? "⭐⭐⭐⭐⭐" : "⭐"}</p>
             </div>
         </>
     );
