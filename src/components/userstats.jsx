@@ -1,10 +1,8 @@
-function Userstats({users}) {
+function Userstats({ users }) {
 
     const allUsers = users.length;
     const users20 = users.filter((user) => user.age === 20)
     const users22 = users.filter((user) => user.age === 22)
-    //console.log(users20)
-     
 
     return (
         <>

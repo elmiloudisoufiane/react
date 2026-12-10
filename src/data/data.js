@@ -12,6 +12,8 @@ const users = [
   { id: 11, name: "bono", age: 20, isSpecial: true },
   { id: 12, name: "bono", age: 20, isSpecial: false },
   { id: 13, name: "bono", age: 20, isSpecial: false },
+  { id: 14, name: "bono", age: 20, isSpecial: false },
+  { id: 15, name: "bono", age: 20, isSpecial: false }
 ];
 
 export default users;

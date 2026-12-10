@@ -1,10 +1,6 @@
-import React from "react";
 import "../App.css";
 
 const card = ({ name, age, isSpecial }) => {
-    function showName() {
-        alert("Hello, world!")
-    }
 
     return (
         <>
@@ -12,7 +8,7 @@ const card = ({ name, age, isSpecial }) => {
                 <p>username : {name}</p>
                 <p>age : {age}</p>
                 <p>{isSpecial ? "⭐⭐⭐⭐⭐" : "not Special"}</p>
-                <button onClick={showName}>click</button>
+                <button onClick={()=> alert(`Hello, ${name}`)}>click</button>
             </div>
         </>
     );
