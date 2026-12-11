@@ -14,7 +14,6 @@ body {
     background-color: #7300ff;
     border-radius: 10px;
     display: inline-block;
-    height: 150px;
 }
 
 .user-card:hover{
@@ -25,4 +24,16 @@ body {
 
 button{
     background-color: #8c5bc9;
+}
+
+.counter_value.soso{
+    color: blue;
+}
+
+.counter_value.posi{
+    color: greenyellow;
+}
+
+.counter_value.nega{
+    color: red;
 }
