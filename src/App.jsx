@@ -4,14 +4,13 @@ import Header from "./components/header";
 import users from "./data/data";
 import Userstats from "./components/Userstat";
 import Counter from "./components/counter";
-import NamePreview from "./components/namePreview";
 import { useState } from "react";
-//import { SakuraRain } from "sakura-rain/react";
 
 
 function App() {
   const [search, setSearch] = useState("");
-  const [filterName, setFilterName] = useState("have22yo");
+  const [filterName, setFilterName] = useState("have20yo");
+  const [isSpecial, setIsSpecial] = useState(false)
 
   const usersFilter = users.filter((user) => user.name.toLowerCase().includes(search.toLowerCase()))
 
@@ -27,21 +26,30 @@ function App() {
     return true;
   })
 
+  const isSpecialFilter = filteringName.filter((user) => {
+    if (isSpecial) {
+      return user.isSpecial === true
+    }
+    return true;
+  })
+
   return (
     <>
-      {/*<SakuraRain count={70} wind={0.25} />*/}
       <Header />
-      <input placeholder="enter search ..." value={search} onChange={(e) => setSearch(e.target.value)} /><br />
-      <NamePreview />
-      <br />
-      {/* add select options */}
-      <select value={filterName} onChange={(e) => setFilterName(e.target.value)} >
-        <option value="have22yo">22</option>
-        <option value="have21yo">21</option>
-        <option value="have20yo">20</option>
-      </select>
-      <Userstats users={filteringName} />
-      {filteringName.map((user) => <Card key={user.id} {...user} />)}
+      <div className="display">
+        <input placeholder="enter search ..." value={search} onChange={(e) => setSearch(e.target.value)} /><br />
+
+        {/* add select options */}
+        <select value={filterName} onChange={(e) => setFilterName(e.target.value)} >
+          <option value="have22yo">22</option>
+          <option value="have21yo">21</option>
+          <option value="have20yo">20</option>
+        </select>
+
+        <input type="checkbox" checked={isSpecial} onChange={(e)=> setIsSpecial(e.target.checked)}/>
+      </div>
+      <Userstats users={isSpecialFilter} />
+      {isSpecialFilter.map((user) => <Card key={user.id} {...user} />)}
       <Counter />
       <Footer />
     </>
